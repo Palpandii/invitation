@@ -14,8 +14,8 @@ export const VENUES = [
 
 // How to reach Mettamalai by bus
 export const BUS_ROUTES = [
-  { from: "Sathur", to: "Sivakasi", stop: "Mettamalai" },
-  { from: "Sivakasi", to: "Sathur", stop: "Mettamalai" },
+  { from: "Sattur", to: "Sivakasi", stop: "Mettamalai" },
+  { from: "Sivakasi", to: "Sattur", stop: "Mettamalai" },
 ];
 
 // Photos — put your image files in the public/images/ folder with these exact names.
