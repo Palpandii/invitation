@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import Sound from "../utils/sound.js";
 
 // Tap / click anywhere on the page -> a burst of flowers + a soft bell sound.
-const FLOWERS = ["🌸", "🌺", "🌼", "🏵️", "💮", "🌷"];
+const FLOWERS = ["🌸", "🌺", "🌼", "🏵️", "💮", "🌷", "😍", "❤️"];
 const COUNT = 12;
 
 function burst(x, y) {

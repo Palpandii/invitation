@@ -24,14 +24,14 @@ export default function Details() {
               <p className="text-xl font-semibold mt-2">Thursday, 10 December 2026</p>
               <p className="mt-2">Karthigai 24 · Dwitiya Tithi · Moolam Nakshatram · Siddha Yogam</p>
               <p className="mt-1">Between 7:30 AM and 8:50 AM · Dhanus Lagnam</p>
-              <p className="mt-1">Arulmigu Sri Subramaniya Swamy Temple, Sathur</p>
+              <p className="mt-1">Arulmigu Sri Subramaniya Swamy Temple, Sattur</p>
             </Tilt>
           </Reveal>
         </div>
         <Reveal delay={200}>
           <p className="mt-12 leading-loose text-xl italic">
             With the blessings of our elders, the marriage has been arranged and will be solemnised at
-            Arulmigu Sri Subramaniya Swamy Temple, Sathur. We cordially invite you, along with your family
+            Arulmigu Sri Subramaniya Swamy Temple, Sattur. We cordially invite you, along with your family
             and friends, to grace the occasion and bless the couple.
           </p>
         </Reveal>

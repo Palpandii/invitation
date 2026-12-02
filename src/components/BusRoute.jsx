@@ -30,7 +30,7 @@ export default function BusRoute() {
       <div className="max-w-3xl mx-auto">
         <Reveal sfx>
           <h2 className="shimmer cinzel text-center text-2xl font-bold">HOW TO REACH BY BUS</h2>
-          <p className="text-center mt-3 text-lg italic">Mettamalai is on the Sathur – Sivakasi route</p>
+          <p className="text-center mt-3 text-lg italic">Mettamalai is on the Sattur – Sivakasi route</p>
           <div className="divider my-5 text-xl">✦</div>
         </Reveal>
         <div className="grid sm:grid-cols-2 gap-6">
