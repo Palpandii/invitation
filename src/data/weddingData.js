@@ -2,13 +2,13 @@
 export const TARGET = new Date("2026-12-10T07:30:00+05:30"); // Muhurtham, IST
 
 export const FAMILY = {
-  groomParents: "Mr. N. Murugan & Mrs. M. Muneeswari",
-  brideParents: "Mr. K. Marisamy & Mrs. M. Sundari",
-  groomBrothers: "M. Arun, Trader & Investor · M. Bala, Founder & CEO, LENOTech",
+  groomParents: "Mr. K. Marisamy & Mrs. M. Sundari",
+  brideParents: "Mr. N. Murugan & Mrs. M. Muneeswari",
+  brideBrothers: "M. Arun, Trader & Investor · M. Bala, Founder & CEO, LENOTech",
 };
 
 export const VENUES = [
-  { tag: "WEDDING", name: "Arulmigu Sri Subramaniya Swamy Temple", where: "Sathur", q: "Sri Subramaniya Swamy Temple Sathur" },
+  { tag: "WEDDING", name: "Arulmigu Sri Subramaniya Swamy Temple", where: "Sattur", q: "Sri Subramaniya Swamy Temple Sattur" },
   { tag: "ENGAGEMENT", name: "T.M.S. Mandapam", where: "Near Thevar Statue, Mettamalai", q: "TMS Mandapam Mettamalai Thevar Silai" },
 ];
 

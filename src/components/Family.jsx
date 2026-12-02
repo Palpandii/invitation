@@ -6,7 +6,7 @@ const cards = [
   {
     top: "WITH BEST COMPLIMENTS FROM",
     lines: ["Mr. N. Murugan", "Mrs. M. Muneeswari"],
-    sub: ["Groom's Brothers", FAMILY.groomBrothers, "Mettamalai · Mobile: 89250 47995"],
+    sub: ["Bride's Brothers", FAMILY.brideBrothers, "Mettamalai · Mobile: 89250 47995"],
   },
   {
     top: "WITH WARM REGARDS FROM",

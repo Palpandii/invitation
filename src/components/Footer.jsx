@@ -15,6 +15,9 @@ export default function Footer() {
       >
         ↑ Back to Top
       </button>
+      <p className="mt-10 pt-6 border-t border-[#c9a24a]/30 text-xs tracking-widest cinzel opacity-80">
+        Developed with ♥ by <span className="text-[#f0d78c] font-semibold">LENOTech</span>
+      </p>
     </footer>
   );
 }
