@@ -1,5 +1,4 @@
-import { TARGET } from "../data/weddingData.js";
-import { useCountdown } from "../hooks/useCountdown.js";
+import { useLang } from "../i18n/LangContext.jsx";
 
 function Digit({ value, label }) {
   return (
@@ -13,14 +12,30 @@ function Digit({ value, label }) {
   );
 }
 
-export default function Countdown() {
-  const t = useCountdown(TARGET);
+// Shows the live countdown, or the "Today" / "Married" message once the Muhurtham arrives
+export default function Countdown({ t: time }) {
+  const { t } = useLang();
+
+  if (time.phase !== "before") {
+    const today = time.phase === "today";
+    return (
+      <div className="celebrate-card max-w-xl mx-auto rounded-2xl px-6 py-8 text-center relative overflow-hidden sheen">
+        <div className="text-3xl mb-2" aria-hidden="true">{today ? "🪔" : "💍"}</div>
+        <p className="shimmer-light cinzel text-2xl sm:text-3xl font-bold">{today ? t("todayTitle") : t("marriedTitle")}</p>
+        <p className="mt-3 text-[#f3e3bf] text-lg italic">{today ? t("todaySub") : t("marriedSub")}</p>
+      </div>
+    );
+  }
+
   return (
-    <div className="grid grid-cols-4 gap-2 sm:gap-4 max-w-xl mx-auto">
-      <Digit value={t.days} label="Days" />
-      <Digit value={t.hours} label="Hours" />
-      <Digit value={t.minutes} label="Minutes" />
-      <Digit value={t.seconds} label="Seconds" />
+    <div>
+      <p className="cinzel text-[#6b0f1a] tracking-widest text-xs mb-4 opacity-80">{t("countdownTitle")}</p>
+      <div className="grid grid-cols-4 gap-2 sm:gap-4 max-w-xl mx-auto" role="timer" aria-live="off">
+        <Digit value={time.days} label={t("days")} />
+        <Digit value={time.hours} label={t("hours")} />
+        <Digit value={time.minutes} label={t("minutes")} />
+        <Digit value={time.seconds} label={t("seconds")} />
+      </div>
     </div>
   );
 }

@@ -4,9 +4,11 @@ import Tilt from "./Tilt.jsx";
 import Photo from "./Photo.jsx";
 import Sound from "../utils/sound.js";
 import { PHOTOS } from "../data/weddingData.js";
+import { useLang } from "../i18n/LangContext.jsx";
 
 export default function Poster() {
   const [open, setOpen] = useState(false);
+  const { t } = useLang();
 
   useEffect(() => {
     if (!open) return;
@@ -18,7 +20,7 @@ export default function Poster() {
   return (
     <section className="py-20 px-6 relative overflow-hidden" style={{ background: "linear-gradient(180deg,#f3e3bf,#fbf6ea)" }}>
       <Reveal sfx>
-        <p className="cinzel text-center text-[#6b0f1a] tracking-widest text-sm">GROOM WEDS BRIDE</p>
+        <p className="cinzel text-center text-[#6b0f1a] tracking-widest text-sm">{t("posterHeading")}</p>
         <div className="divider my-5 text-xl">❀</div>
       </Reveal>
       <Reveal delay={150}>
@@ -33,7 +35,7 @@ export default function Poster() {
               <Photo src={PHOTOS.poster} alt="Ajith weds Pappu — 10.12.2026" label="Poster" className="poster-img" />
             </button>
           </Tilt>
-          <p className="text-center text-sm mt-4 italic opacity-80">Tap the poster to view it in full</p>
+          <p className="text-center text-sm mt-4 italic opacity-80">{t("tapPoster")}</p>
         </div>
       </Reveal>
 
