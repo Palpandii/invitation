@@ -26,8 +26,8 @@ export default function LinkMaker() {
 
     const msg = (l) =>
         lang === "ta"
-            ? `அன்புள்ள ${l.name},\nஅஜித் & பப்பு திருமணத்திற்குத் தங்களை அன்புடன் அழைக்கிறோம் 💐\n10 டிசம்பர் 2026 · சாத்தூர்\n\n${l.url}`
-            : `Dear ${l.name},\nYou're warmly invited to the wedding of Ajith & Pappu 💐\n10 Dec 2026 · Sattur\n\n${l.url}`;
+            ? `அன்புள்ள ${l.name},\nஅஜித் & பாப்பு திருமணத்திற்குத் தங்களை அன்புடன் அழைக்கிறோம் 💐\n10 டிசம்பர் 2026 · சாத்தூர்\n\n${l.url}`
+            : `Dear ${l.name},\nYou're warmly invited to the wedding of Ajith & Paappu 💐\n10 Dec 2026 · Sattur\n\n${l.url}`;
 
     const copy = async (l, i) => {
         try { await navigator.clipboard.writeText(msg(l)); setCopied(i); setTimeout(() => setCopied(-1), 1600); } catch (e) { }

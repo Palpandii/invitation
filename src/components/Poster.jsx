@@ -32,7 +32,7 @@ export default function Poster() {
               onClick={() => { Sound.click(); setOpen(true); }}
               aria-label="View invitation poster full screen"
             >
-              <Photo src={PHOTOS.poster} alt="Ajith weds Pappu — 10.12.2026" label="Poster" className="poster-img" />
+              <Photo src={PHOTOS.poster} alt="Ajith weds Paappu — 10.12.2026" label="Poster" className="poster-img" />
             </button>
           </Tilt>
           <p className="text-center text-sm mt-4 italic opacity-80">{t("tapPoster")}</p>
@@ -43,7 +43,7 @@ export default function Poster() {
         <div className="lightbox" onClick={() => setOpen(false)} role="dialog" aria-modal="true" aria-label="Invitation poster">
           <button type="button" className="lb-btn lb-close" onClick={() => setOpen(false)} aria-label="Close">✕</button>
           <div className="lb-frame" onClick={(e) => e.stopPropagation()}>
-            <Photo src={PHOTOS.poster} alt="Ajith weds Pappu — 10.12.2026" label="Poster" className="lb-img" />
+            <Photo src={PHOTOS.poster} alt="Ajith weds Paappu — 10.12.2026" label="Poster" className="lb-img" />
           </div>
         </div>
       )}

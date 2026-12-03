@@ -36,7 +36,7 @@ export default function Gallery() {
             <Reveal key={src} delay={(i % 3) * 120}>
               <Tilt className="rounded-xl overflow-hidden border-2 border-[#c9a24a] shadow-lg sheen relative bg-[#fffaf0]">
                 <button type="button" onClick={() => show(i)} className="block w-full p-0 border-0 bg-transparent" aria-label={`Open photo ${i + 1}`}>
-                  <Photo src={src} alt={`Ajith & Pappu — photo ${i + 1}`} label={t("photo", { n: i + 1 })} className="gal-img" />
+                  <Photo src={src} alt={`Ajith & Paappu — photo ${i + 1}`} label={t("photo", { n: i + 1 })} className="gal-img" />
                 </button>
               </Tilt>
             </Reveal>
@@ -49,7 +49,7 @@ export default function Gallery() {
           <button type="button" className="lb-btn lb-close" onClick={() => setOpen(null)} aria-label="Close">✕</button>
           <button type="button" className="lb-btn lb-prev" onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label="Previous photo">‹</button>
           <div onClick={(e) => e.stopPropagation()} className="lb-frame">
-            <Photo src={PHOTOS.gallery[open]} alt={`Ajith & Pappu — photo ${open + 1}`} label={t("photo", { n: open + 1 })} className="lb-img" />
+            <Photo src={PHOTOS.gallery[open]} alt={`Ajith & Paappu — photo ${open + 1}`} label={t("photo", { n: open + 1 })} className="lb-img" />
           </div>
           <button type="button" className="lb-btn lb-next" onClick={(e) => { e.stopPropagation(); step(1); }} aria-label="Next photo">›</button>
         </div>

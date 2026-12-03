@@ -5,9 +5,9 @@
 
 export const COUPLE = {
   groomShort: { en: "Ajith", ta: "அஜித்" },
-  brideShort: { en: "Pappu", ta: "பப்பு" },
-  groomFull: { en: "M. Ponraj (Ajith)", ta: "ம. பொன்ராஜ் (அஜித்)" },
-  brideFull: { en: "M. Pandeeswari (Pappu)", ta: "ம. பாண்டீஸ்வரி (பப்பு)" },
+  brideShort: { en: "Paappu", ta: "பாப்பு" },
+  groomFull: { en: "M. Ponraj (Ajith)", ta: "மு. பொன்ராஜ் (அஜித்)" },
+  brideFull: { en: "M. Pandeeswari (Paappu)", ta: "மு. பாண்டீஸ்வரி (பாப்பு)" },
   groomQualification: "ITI",
   dateShort: "10 · 12 · 2026",
   weekday: { en: "Thursday", ta: "வியாழக்கிழமை" },
@@ -15,10 +15,10 @@ export const COUPLE = {
 
 export const FAMILY = {
   groomParents: { en: "Mr. K. Marisamy & Mrs. M. Sundari", ta: "திரு. க. மாரிசாமி – திருமதி ம. சுந்தரி" },
-  brideParents: { en: "Mr. N. Murugan & Mrs. M. Muneeswari", ta: "திரு. ந. முருகன் – திருமதி ம. முனீஸ்வரி" },
+  brideParents: { en: "Mr. N. Murugan & Mrs. M. Muneeswari", ta: "திரு. ந. முருகன் – திருமதி மு. முனீஸ்வரி" },
   brideBrothers: {
     en: "M. Arun, Trader & Investor · M. Bala, Founder & CEO, LENOTech",
-    ta: "ம. அருண், வர்த்தகர் & முதலீட்டாளர் · ம. பாலா, நிறுவனர் & CEO, LENOTech",
+    ta: "மு. அருண், வர்த்தகர் & முதலீட்டாளர் · மு. பாலா, நிறுவனர் & CEO, LENOTech",
   },
 };
 
@@ -34,7 +34,7 @@ export const EVENTS = [
   {
     id: "engagement",
     tag: { en: "ENGAGEMENT", ta: "நிச்சயதார்த்தம்" },
-    title: "Engagement · Ajith & Pappu",
+    title: "Engagement · Ajith & Paappu",
     start: "2026-12-09T19:38:00+05:30",
     end: "2026-12-09T21:38:00+05:30",
     date: { en: "Wednesday, 9 December 2026", ta: "2026 டிசம்பர் 9, புதன்கிழமை" },
@@ -45,7 +45,7 @@ export const EVENTS = [
   {
     id: "wedding",
     tag: { en: "WEDDING MUHURTHAM", ta: "திருமண முகூர்த்தம்" },
-    title: "Wedding · Ajith & Pappu",
+    title: "Wedding · Ajith & Paappu",
     start: "2026-12-10T07:30:00+05:30",
     end: "2026-12-10T08:50:00+05:30",
     date: { en: "Thursday, 10 December 2026", ta: "2026 டிசம்பர் 10, வியாழக்கிழமை" },
