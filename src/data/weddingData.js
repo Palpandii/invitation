@@ -25,8 +25,8 @@ export const FAMILY = {
 // Phone numbers — used for Call, WhatsApp and RSVP.
 // `wa` = number with country code, digits only.
 export const CONTACTS = {
-  bride: { label: { en: "Bride's family", ta: "மணமகள் வீட்டார்" }, display: "89250 47995", tel: "+918925047995", wa: "918925047995" },
-  groom: { label: { en: "Groom's family", ta: "மணமகன் வீட்டார்" }, display: "97860 74301", tel: "+919786074301", wa: "919786074301" },
+  bride: { label: { en: "Bride's family", ta: "மணமகள் வீட்டார்" }, display: "89250 47995", tel: "+918925047995", wa: "919384904114" },
+  groom: { label: { en: "Groom's family", ta: "மணமகன் வீட்டார்" }, display: "97860 74301", tel: "+919786074301", wa: "917695904348" },
 };
 
 // Events — times are IST. Used for the event cards, countdown and "Add to Calendar".
